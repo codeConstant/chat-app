@@ -1,0 +1,182 @@
+{
+  "D:\\chat-app\\.claude\\settings.json": {
+    "mtime": 1781503843.5063567,
+    "ast_hash": "7bf81dca0376bde3a32244b82bc7cbc0",
+    "semantic_hash": "7bf81dca0376bde3a32244b82bc7cbc0"
+  },
+  "D:\\chat-app\\.claude\\settings.local.json": {
+    "mtime": 1778164035.9441216,
+    "ast_hash": "d7c2f8b592c3d81f85b377f0b0ec03ef",
+    "semantic_hash": "d7c2f8b592c3d81f85b377f0b0ec03ef"
+  },
+  "D:\\chat-app\\package.json": {
+    "mtime": 1778163672.5162754,
+    "ast_hash": "bbf5f00831baf034df7d4e3597845ea8",
+    "semantic_hash": "bbf5f00831baf034df7d4e3597845ea8"
+  },
+  "D:\\chat-app\\skills-lock.json": {
+    "mtime": 1781501709.7134523,
+    "ast_hash": "c75019dc3c066b17080f38c2e19d439e",
+    "semantic_hash": "c75019dc3c066b17080f38c2e19d439e"
+  },
+  "D:\\chat-app\\src\\App.jsx": {
+    "mtime": 1778164197.0767126,
+    "ast_hash": "5df149193a85c2667c04de3f691aa06a",
+    "semantic_hash": "5df149193a85c2667c04de3f691aa06a"
+  },
+  "D:\\chat-app\\src\\chat\\ChatApp.jsx": {
+    "mtime": 1778420442.0056796,
+    "ast_hash": "d01c92b5dc2fb03151fe2a96ed0ec7b2",
+    "semantic_hash": "d01c92b5dc2fb03151fe2a96ed0ec7b2"
+  },
+  "D:\\chat-app\\src\\chat\\components\\ChatWindow.jsx": {
+    "mtime": 1778416331.4427538,
+    "ast_hash": "43335977bba9251745e5c5c78920c3e3",
+    "semantic_hash": "43335977bba9251745e5c5c78920c3e3"
+  },
+  "D:\\chat-app\\src\\chat\\components\\ConnectionPanel.jsx": {
+    "mtime": 1778420428.4849682,
+    "ast_hash": "195599f61d3099a63f6bccc2077d6331",
+    "semantic_hash": "195599f61d3099a63f6bccc2077d6331"
+  },
+  "D:\\chat-app\\src\\chat\\components\\ContactList.jsx": {
+    "mtime": 1778406736.7739394,
+    "ast_hash": "310f3822bcdb0e4826ef1b1522ac0001",
+    "semantic_hash": "310f3822bcdb0e4826ef1b1522ac0001"
+  },
+  "D:\\chat-app\\src\\chat\\components\\MessageInput.jsx": {
+    "mtime": 1778400214.2817154,
+    "ast_hash": "e8e9a3d29a42a193603b51196a70b868",
+    "semantic_hash": "e8e9a3d29a42a193603b51196a70b868"
+  },
+  "D:\\chat-app\\src\\chat\\components\\MessageList.jsx": {
+    "mtime": 1778420460.1838732,
+    "ast_hash": "e05cf92e7433f2bfc3aeb5dfd43cf092",
+    "semantic_hash": "e05cf92e7433f2bfc3aeb5dfd43cf092"
+  },
+  "D:\\chat-app\\src\\chat\\context\\ChatContext.jsx": {
+    "mtime": 1778420470.8858576,
+    "ast_hash": "2fdc33d853ffff7caa5bd356034765e8",
+    "semantic_hash": "2fdc33d853ffff7caa5bd356034765e8"
+  },
+  "D:\\chat-app\\src\\chat\\hooks\\useChatHistory.js": {
+    "mtime": 1778415606.275818,
+    "ast_hash": "7949d41f942528760b43ecfd6d413a17",
+    "semantic_hash": "7949d41f942528760b43ecfd6d413a17"
+  },
+  "D:\\chat-app\\src\\chat\\hooks\\useContacts.js": {
+    "mtime": 1778406704.6165302,
+    "ast_hash": "4ca886ee58a5f6e137aa6df5209e5c3b",
+    "semantic_hash": "4ca886ee58a5f6e137aa6df5209e5c3b"
+  },
+  "D:\\chat-app\\src\\chat\\hooks\\useOnlineUsers.js": {
+    "mtime": 1778408896.9874363,
+    "ast_hash": "ec2a2bb072151c338852e5560f974e76",
+    "semantic_hash": "ec2a2bb072151c338852e5560f974e76"
+  },
+  "D:\\chat-app\\src\\chat\\hooks\\useStompClient.js": {
+    "mtime": 1778408934.8984988,
+    "ast_hash": "32890e34f31b8b95a8ac2313103218c6",
+    "semantic_hash": "32890e34f31b8b95a8ac2313103218c6"
+  },
+  "D:\\chat-app\\src\\chat\\utils\\jwtHelper.js": {
+    "mtime": 1778420419.039886,
+    "ast_hash": "b5a0b7ac7d8072212828d92c8e56bd00",
+    "semantic_hash": "b5a0b7ac7d8072212828d92c8e56bd00"
+  },
+  "D:\\chat-app\\src\\main.jsx": {
+    "mtime": 1778400274.090741,
+    "ast_hash": "aac73de45e32ed345693c443dc8f1dd3",
+    "semantic_hash": "aac73de45e32ed345693c443dc8f1dd3"
+  },
+  "D:\\chat-app\\vite.config.js": {
+    "mtime": 1778415596.2824605,
+    "ast_hash": "4e371bc1bce830ed01b56f5441cc982a",
+    "semantic_hash": "4e371bc1bce830ed01b56f5441cc982a"
+  },
+  "D:\\chat-app\\.agents\\skills\\frontend-design\\LICENSE.txt": {
+    "mtime": 1781501680.3545918,
+    "ast_hash": "29256199be2a609aac596980ffc11996",
+    "semantic_hash": "29256199be2a609aac596980ffc11996"
+  },
+  "D:\\chat-app\\.agents\\skills\\frontend-design\\SKILL.md": {
+    "mtime": 1781501680.3545918,
+    "ast_hash": "f5c3db69b9c6a00578301dd0cbe90253",
+    "semantic_hash": "f5c3db69b9c6a00578301dd0cbe90253"
+  },
+  "D:\\chat-app\\.claude\\CLAUDE.md": {
+    "mtime": 1781503843.4973624,
+    "ast_hash": "817fe671013b35ae0bc9301dfe449a87",
+    "semantic_hash": "817fe671013b35ae0bc9301dfe449a87"
+  },
+  "D:\\chat-app\\.claude\\skills\\frontend-design\\LICENSE.txt": {
+    "mtime": 1781501680.3545918,
+    "ast_hash": "29256199be2a609aac596980ffc11996",
+    "semantic_hash": "29256199be2a609aac596980ffc11996"
+  },
+  "D:\\chat-app\\.claude\\skills\\frontend-design\\SKILL.md": {
+    "mtime": 1781501680.3545918,
+    "ast_hash": "f5c3db69b9c6a00578301dd0cbe90253",
+    "semantic_hash": "f5c3db69b9c6a00578301dd0cbe90253"
+  },
+  "D:\\chat-app\\.claude\\skills\\graphify\\SKILL.md": {
+    "mtime": 1781503843.4943283,
+    "ast_hash": "26828fbc6cf325d3fb0ba6a3a28e03a1",
+    "semantic_hash": "26828fbc6cf325d3fb0ba6a3a28e03a1"
+  },
+  "D:\\chat-app\\.claude\\skills\\graphify\\references\\add-watch.md": {
+    "mtime": 1781503535.244049,
+    "ast_hash": "0df0589623217ca38a12bdcabfb42f4c",
+    "semantic_hash": "0df0589623217ca38a12bdcabfb42f4c"
+  },
+  "D:\\chat-app\\.claude\\skills\\graphify\\references\\exports.md": {
+    "mtime": 1781503535.2450485,
+    "ast_hash": "c04ddf8f1f5ef5e262ebec491a523c74",
+    "semantic_hash": "c04ddf8f1f5ef5e262ebec491a523c74"
+  },
+  "D:\\chat-app\\.claude\\skills\\graphify\\references\\extraction-spec.md": {
+    "mtime": 1781503535.2465575,
+    "ast_hash": "24808b03abfeaf5f6435bb69c0125b2c",
+    "semantic_hash": "24808b03abfeaf5f6435bb69c0125b2c"
+  },
+  "D:\\chat-app\\.claude\\skills\\graphify\\references\\github-and-merge.md": {
+    "mtime": 1781503535.247565,
+    "ast_hash": "cde13df085e4c492aeb7ba298a996d0d",
+    "semantic_hash": "cde13df085e4c492aeb7ba298a996d0d"
+  },
+  "D:\\chat-app\\.claude\\skills\\graphify\\references\\hooks.md": {
+    "mtime": 1781503535.248574,
+    "ast_hash": "3f545db6ce646650bb9de588f5512a27",
+    "semantic_hash": "3f545db6ce646650bb9de588f5512a27"
+  },
+  "D:\\chat-app\\.claude\\skills\\graphify\\references\\query.md": {
+    "mtime": 1781503535.2495735,
+    "ast_hash": "c2a8e798674a81b02aa9975f43023819",
+    "semantic_hash": "c2a8e798674a81b02aa9975f43023819"
+  },
+  "D:\\chat-app\\.claude\\skills\\graphify\\references\\transcribe.md": {
+    "mtime": 1781503535.250573,
+    "ast_hash": "70f6aa30d6211f3a2c7e9fc45479f50c",
+    "semantic_hash": "70f6aa30d6211f3a2c7e9fc45479f50c"
+  },
+  "D:\\chat-app\\.claude\\skills\\graphify\\references\\update.md": {
+    "mtime": 1781503535.2515757,
+    "ast_hash": "0dad167a95bdb389f02fecffb60b1bc8",
+    "semantic_hash": "0dad167a95bdb389f02fecffb60b1bc8"
+  },
+  "D:\\chat-app\\CLAUDE.md": {
+    "mtime": 1781503843.5027554,
+    "ast_hash": "43433e6cca9fc0ac6bf0a499d04f1c93",
+    "semantic_hash": "43433e6cca9fc0ac6bf0a499d04f1c93"
+  },
+  "D:\\chat-app\\README.md": {
+    "mtime": 1778164207.898887,
+    "ast_hash": "1d8a85bd3e64328843db29ebb2e73101",
+    "semantic_hash": "1d8a85bd3e64328843db29ebb2e73101"
+  },
+  "D:\\chat-app\\index.html": {
+    "mtime": 1778163672.6591618,
+    "ast_hash": "28fdb6f4c15444b54ffb0bf1224fc1c8",
+    "semantic_hash": "28fdb6f4c15444b54ffb0bf1224fc1c8"
+  }
+}
